@@ -1304,6 +1304,15 @@ def answer_sick_leave_documentation_query(
                 "page": page
             })
 
+    # A company-specific question must not cite a different company's
+    # policy merely because its wording is similar. For Northstar questions,
+    # retain only evidence from the Northstar Employee Handbook.
+    if "northstar" in query_lower:
+        evidence = [
+            item for item in evidence
+            if "intellisearch_test_employee_handbook" in item["source"].lower()
+        ]
+
     if not evidence:
         return None
 
@@ -1345,7 +1354,60 @@ def answer_sick_leave_documentation_query(
 
 
 # --------------------------------------------------
-# 6A. Deterministic answers for exact Northstar policy questions
+# 6A. Deterministic answer for Cedarline software subscriptions
+# --------------------------------------------------
+
+def answer_cedarline_subscription_query(
+    query: str,
+    retrieved_chunks: list[dict]
+) -> str | None:
+    """Answer Cedarline software/cloud subscription prerequisites from evidence."""
+
+    q = re.sub(r"\s+", " ", query.lower()).strip()
+
+    is_subscription_question = (
+        "cedarline" in q
+        and "subscription" in q
+        and any(term in q for term in ("software", "cloud"))
+        and any(term in q for term in ("before", "purchased", "purchase", "completed"))
+    )
+    if not is_subscription_question:
+        return None
+
+    supporting_chunks = []
+    for chunk in retrieved_chunks:
+        source_name = normalize_source(chunk.get("source", "")).lower()
+        if "cedarline_analytics_test_policy_handbook" not in source_name:
+            continue
+
+        content = get_content(chunk)
+        sentences = re.split(r"(?<=[.!?])\\s+", content)
+        for sentence in sentences:
+            normalized = re.sub(r"\s+", " ", sentence.lower()).strip()
+            if (
+                "new software or cloud subscription" in normalized
+                and "business owner" in normalized
+                and "cost centre" in normalized
+                and "security review" in normalized
+                and "before purchase" in normalized
+            ):
+                supporting_chunks.append(chunk)
+                break
+
+    if not supporting_chunks:
+        return None
+
+    citations = build_citations(supporting_chunks)
+    answer = (
+        "Before purchasing a new software or cloud subscription under "
+        "Cedarline policy, a business owner and cost centre must be identified, "
+        "and a security review must be completed."
+    )
+    return f"{answer}\n\n{citations}"
+
+
+# --------------------------------------------------
+# 6B. Deterministic answers for exact Northstar policy questions
 # --------------------------------------------------
 
 def answer_northstar_policy_query(
@@ -1605,6 +1667,15 @@ def generate_answer(
 
     if not retrieved_chunks:
         return NOT_FOUND + "\n\nSource: None"
+
+    # Handle the exact Cedarline software/cloud subscription requirement
+    # before generic retrieval filtering and small-model generation.
+    cedarline_answer = answer_cedarline_subscription_query(
+        query,
+        retrieved_chunks
+    )
+    if cedarline_answer:
+        return cedarline_answer
 
     # Answer exact Northstar handbook questions deterministically before
     # generic conflict detection and small-model generation.

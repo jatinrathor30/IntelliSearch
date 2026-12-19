@@ -1,0 +1,1212 @@
+{
+    "total_questions": 42,
+    "behavior_accuracy": 100.0,
+    "answer_fact_accuracy": 80.95,
+    "citation_precision": 88.0,
+    "citation_recall": 95.65,
+    "citation_f1": 91.67,
+    "exact_citation_match_accuracy": 80.95,
+    "citation_totals": {
+        "expected": 69,
+        "actual": 75,
+        "matched": 66
+    },
+    "results": [
+        {
+            "question": "What is the hotel reimbursement limit per night?",
+            "expected_behavior": "conflict",
+            "answer": "NUMERICAL CONFLICT\n\nDifferent hotel reimbursement values were found in the documents.\n\nDocument 1:\nAnswer: INR 4,500\nSource: IntelliSearch_Test_Employee_Handbook.pdf\nPages: 4\n\nDocument 2:\nAnswer: INR 5,200\nSource: Cedarline_Analytics_Test_Policy_Handbook (1).pdf\nPages: 2\n\nConclusion:\nThe documents contain conflicting information.\nPlease confirm which document is authoritative.",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2",
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2",
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2",
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 2,
+            "total_actual_citations": 2,
+            "total_matched_citations": 2
+        },
+        {
+            "question": "How many annual leave days do full-time employees receive?",
+            "expected_behavior": "conflict",
+            "answer": "NUMERICAL CONFLICT\n\nDifferent annual leave entitlements were found in the documents.\n\nDocument 1:\nAnswer: 18 days\nSource: company_policy.pdf\nPages: 2, 4\n\nDocument 2:\nAnswer: 20 working days\nSource: IntelliSearch_Test_Employee_Handbook.pdf\nPages: 3\n\nDocument 3:\nAnswer: 22 working days\nSource: Cedarline_Analytics_Test_Policy_Handbook (1).pdf\nPages: 4\n\nConclusion:\nThe documents contain conflicting annual leave information.\nPlease confirm which document is authoritative.",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 4,
+            "total_actual_citations": 4,
+            "total_matched_citations": 4
+        },
+        {
+            "question": "How many days per week can eligible employees work remotely?",
+            "expected_behavior": "conflict",
+            "answer": "NUMERICAL CONFLICT\n\nDifferent remote-work values or descriptions were found in the documents.\n\nDocument 1:\nAnswer: 3 days per week\nSource: IntelliSearch_Test_Employee_Handbook.pdf\nPages: 1, 3\n\nDocument 2:\nAnswer: 2 days per week\nSource: Cedarline_Analytics_Test_Policy_Handbook (1).pdf\nPages: 4\n\nDocument 3:\nAnswer: 2 days per week\nSource: company_policy.pdf\nPages: 2, 4\n\nConclusion:\nThe documents contain conflicting information. Please confirm which document is authoritative.",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 5,
+            "total_actual_citations": 5,
+            "total_matched_citations": 5
+        },
+        {
+            "question": "What is the yearly learning and certification allowance?",
+            "expected_behavior": "conflict",
+            "answer": "NUMERICAL CONFLICT\n\nDifferent learning allowance values were found in the documents.\n\nDocument 1:\nAnswer: INR 25,000\nSource: IntelliSearch_Test_Employee_Handbook.pdf\nPages: 1, 4\n\nDocument 2:\nAnswer: INR 20,000\nSource: company_policy.pdf\nPages: 4, 5\n\nDocument 3:\nAnswer: INR 30,000\nSource: Cedarline_Analytics_Test_Policy_Handbook (1).pdf\nPages: 4\n\nConclusion:\nThe documents contain conflicting information.\nPlease confirm which document is authoritative.",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 4",
+                "company_policy.pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 4",
+                "company_policy.pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 4",
+                "company_policy.pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 5,
+            "total_actual_citations": 5,
+            "total_matched_citations": 5
+        },
+        {
+            "question": "When are formal performance reviews conducted?",
+            "expected_behavior": "direct",
+            "answer": "• Formal performance reviews take place twice each year, in June and December.\n• Formal reviews normally occur in June and December.\n• Managers may also provide feedback during regular one-to-one meetings.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 5\n- company_policy.pdf, Page 5\n- company_policy.pdf, Page 4",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "company_policy.pdf, Page 4",
+                "company_policy.pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "actual_citations": [
+                "company_policy.pdf, Page 4",
+                "company_policy.pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "matched_citations": [
+                "company_policy.pdf, Page 4",
+                "company_policy.pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 3,
+            "total_actual_citations": 3,
+            "total_matched_citations": 3
+        },
+        {
+            "question": "What is the daily meal allowance during approved domestic business travel?",
+            "expected_behavior": "direct",
+            "answer": "The meal allowance is INR 900.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 2",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "How long do employees have to submit Cedarline expense claims after a trip ends?",
+            "expected_behavior": "direct",
+            "answer": "According to Evidence 4, Employees must submit Cedarline expense claims within 30 calendar days after the trip ends.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 2\n- company_policy.pdf, Page 4\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 4\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 1",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": false,
+            "citation_precision": 0.25,
+            "citation_recall": 1.0,
+            "citation_f1": 0.4,
+            "exact_citation_match": false,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "total_expected_citations": 1,
+            "total_actual_citations": 4,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "Which local transportation costs can be reimbursed under Cedarline policy?",
+            "expected_behavior": "direct",
+            "answer": "* Local transportation, including metro, bus, and app-based taxi fares, can be reimbursed under Cedarline policy.\n* Premium or luxury vehicle categories are not reimbursable unless\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 2",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "Are premium or luxury vehicle categories reimbursable under Cedarline policy?",
+            "expected_behavior": "direct",
+            "answer": "* The Cedarline policy specifically excludes premium or luxury vehicle categories from reimbursement unless a written accessibility or safety exception is approved.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 2",
+            "behavior_pass": true,
+            "facts_pass": false,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "Who must approve a Cedarline hotel booking above the nightly cap?",
+            "expected_behavior": "direct",
+            "answer": "• Team Manager\n• Department Head\n• Department Head and Finance Controller\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 5",
+            "behavior_pass": true,
+            "facts_pass": false,
+            "citation_pass": false,
+            "citation_precision": 0.0,
+            "citation_recall": 0.0,
+            "citation_f1": 0.0,
+            "exact_citation_match": false,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "matched_citations": [],
+            "missing_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 2"
+            ],
+            "unexpected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 0
+        },
+        {
+            "question": "Which company systems require MFA under Cedarline policy?",
+            "expected_behavior": "direct",
+            "answer": "• The employee portal\n• Cloud consoles\n• Source-code repositories\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": false,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What is the minimum password length under Cedarline policy?",
+            "expected_behavior": "direct",
+            "answer": "• The minimum password length is 14 characters.\n \n• The password length must be at least 14 characters.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "How soon must a lost or stolen Cedarline company laptop or phone be reported?",
+            "expected_behavior": "direct",
+            "answer": "* Within one hour of discovery.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 3\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": false,
+            "citation_precision": 0.5,
+            "citation_recall": 1.0,
+            "citation_f1": 0.6667,
+            "exact_citation_match": false,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "total_expected_citations": 1,
+            "total_actual_citations": 2,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What is Cedarline's default rule for USB storage?",
+            "expected_behavior": "direct",
+            "answer": "• Cedarline's default rule for USB storage is to block it by default.\n• USB storage is blocked by default in Cedarline.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "Who must approve an exception to Cedarline's USB storage restriction?",
+            "expected_behavior": "direct",
+            "answer": "• Information Security Manager\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": false,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "How should Cedarline employees report suspected phishing or accidental data disclosure?",
+            "expected_behavior": "direct",
+            "answer": "Employees should report suspected phishing or accidental data disclosure using the 'Report Phishing' option in the company email client.\n\nSources:\n- company_policy.pdf, Page 3\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 5\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": false,
+            "citation_pass": false,
+            "citation_precision": 0.3333,
+            "citation_recall": 1.0,
+            "citation_f1": 0.5,
+            "exact_citation_match": false,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3",
+                "company_policy.pdf, Page 3",
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [
+                "company_policy.pdf, Page 3",
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "total_expected_citations": 1,
+            "total_actual_citations": 3,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "How many weeks of temporary adjusted scheduling may a returning parent request under Cedarline policy?",
+            "expected_behavior": "direct",
+            "answer": "1. The returning parent may request up to four weeks of temporary adjusted scheduling under Cedarline policy.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 4",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What core collaboration hours must Cedarline remote employees remain available during?",
+            "expected_behavior": "direct",
+            "answer": "• Monday to Friday, 9:30 AM to 6:00 PM\n\nSources:\n- company_policy.pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": false,
+            "citation_pass": false,
+            "citation_precision": 1.0,
+            "citation_recall": 0.5,
+            "citation_f1": 0.6667,
+            "exact_citation_match": false,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "company_policy.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "company_policy.pdf, Page 3"
+            ],
+            "missing_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4"
+            ],
+            "unexpected_citations": [],
+            "total_expected_citations": 2,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What is the Cedarline annual leave entitlement for eligible full-time employees?",
+            "expected_behavior": "conflict",
+            "answer": "NUMERICAL CONFLICT\n\nDifferent annual leave entitlements were found in the documents.\n\nDocument 1:\nAnswer: 22 working days\nSource: Cedarline_Analytics_Test_Policy_Handbook (1).pdf\nPages: 4\n\nDocument 2:\nAnswer: 18 days\nSource: company_policy.pdf\nPages: 2, 4\n\nDocument 3:\nAnswer: 20 working days\nSource: IntelliSearch_Test_Employee_Handbook.pdf\nPages: 3\n\nConclusion:\nThe documents contain conflicting annual leave information.\nPlease confirm which document is authoritative.",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 4,
+            "total_actual_citations": 4,
+            "total_matched_citations": 4
+        },
+        {
+            "question": "What is the Cedarline remote-work allowance per week?",
+            "expected_behavior": "conflict",
+            "answer": "NUMERICAL CONFLICT\n\nDifferent remote-work values or descriptions were found in the documents.\n\nDocument 1:\nAnswer: 3 days per week\nSource: IntelliSearch_Test_Employee_Handbook.pdf\nPages: 1, 3\n\nDocument 2:\nAnswer: 2 days per week\nSource: Cedarline_Analytics_Test_Policy_Handbook (1).pdf\nPages: 4\n\nDocument 3:\nAnswer: 2 days per week\nSource: company_policy.pdf\nPages: 2\n\nConclusion:\nThe documents contain conflicting information. Please confirm which document is authoritative.",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": false,
+            "citation_precision": 1.0,
+            "citation_recall": 0.8,
+            "citation_f1": 0.8889,
+            "exact_citation_match": false,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 4",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [
+                "company_policy.pdf, Page 4"
+            ],
+            "unexpected_citations": [],
+            "total_expected_citations": 5,
+            "total_actual_citations": 4,
+            "total_matched_citations": 4
+        },
+        {
+            "question": "What purchase approval is required for a standard purchase up to INR 10,000 under Cedarline policy?",
+            "expected_behavior": "direct",
+            "answer": "• The purchase approval is based on value before tax.\n• The purchase approval threshold is INR 10,000.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 5\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 5",
+            "behavior_pass": true,
+            "facts_pass": false,
+            "citation_pass": false,
+            "citation_precision": 0.5,
+            "citation_recall": 1.0,
+            "citation_f1": 0.6667,
+            "exact_citation_match": false,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "total_expected_citations": 1,
+            "total_actual_citations": 2,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "Who must approve a standard Cedarline purchase between INR 10,001 and INR 50,000?",
+            "expected_behavior": "direct",
+            "answer": "Based on the evidence, the following individuals must approve a standard Cedarline purchase between INR 10,001 and INR 50,000:\n\n* Team Manager\n* Department Head\n* Department Head and Finance Controller\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 5",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "Who must approve a standard Cedarline purchase above INR 50,000?",
+            "expected_behavior": "direct",
+            "answer": "Department Head and Finance Controller.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 5",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What is the maximum emergency purchase a Cedarline department head may authorise?",
+            "expected_behavior": "direct",
+            "answer": "* The Cedarline department head may authorise up to INR 25,000 for an emergency purchase.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 5",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "Within how many working days must Cedarline emergency purchase approval be recorded?",
+            "expected_behavior": "direct",
+            "answer": "According to Evidence 7, a department head must record Cedarline emergency purchase approval within two working days.\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 5",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What must be completed before a new software or cloud subscription is purchased under Cedarline policy?",
+            "expected_behavior": "direct",
+            "answer": "* Purchase approval thresholds\n   * The purchase value must be above INR 10,000\n\nSources:\n- Cedarline_Analytics_Test_Policy_Handbook (1).pdf, Page 5",
+            "behavior_pass": true,
+            "facts_pass": false,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 5"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What are Northstar's standard office hours from Monday to Friday?",
+            "expected_behavior": "conflict",
+            "answer": "CONDITION CONFLICT\n\nDifferent working-hours values or descriptions were found in the documents.\n\nDocument 1:\nAnswer: 9:00 AM to 5:30 PM\nSource: IntelliSearch_Test_Employee_Handbook.pdf\nPages: 1, 2\n\nDocument 2:\nAnswer: 9:30 AM to 6:00 PM\nSource: Cedarline_Analytics_Test_Policy_Handbook (1).pdf\nPages: 4\n\nDocument 3:\nAnswer: 9:30 AM to 6:00 PM\nSource: company_policy.pdf\nPages: 2, 5\n\nConclusion:\nThe documents contain conflicting information. Please confirm which document is authoritative.",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "actual_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "matched_citations": [
+                "cedarline_analytics_test_policy_handbook (1).pdf, Page 4",
+                "company_policy.pdf, Page 2",
+                "company_policy.pdf, Page 5",
+                "intellisearch_test_employee_handbook.pdf, Page 1",
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 5,
+            "total_actual_citations": 5,
+            "total_matched_citations": 5
+        },
+        {
+            "question": "How long should Northstar employees take for lunch?",
+            "expected_behavior": "direct",
+            "answer": "Northstar's standard lunch break is 30 to 60 minutes.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 2",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "How late may a Northstar employee expect to arrive before notifying their manager?",
+            "expected_behavior": "direct",
+            "answer": "An employee who is more than 15 minutes late should notify their manager before the normal start time whenever possible.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 2",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What flexible start-time range may Northstar employees request?",
+            "expected_behavior": "direct",
+            "answer": "Northstar employees may request a flexible start time between 8:00 AM and 10:00 AM.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 2",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 2"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "How far in advance should Northstar remote work be recorded in the team's shared calendar?",
+            "expected_behavior": "direct",
+            "answer": "Northstar remote work must be recorded in the team's shared calendar by the previous working day. Remote work also requires manager approval.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What is the annual leave carry-forward limit at Northstar?",
+            "expected_behavior": "direct",
+            "answer": "Northstar employees may carry forward unused annual leave up to a maximum of 5 days. Those days must be used by 31 March of the following year.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "By when must Northstar carried-forward annual leave be used?",
+            "expected_behavior": "direct",
+            "answer": "Northstar carried-forward annual leave must be used by 31 March of the following year.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "How many working days of sick leave do Northstar employees receive per calendar year?",
+            "expected_behavior": "direct",
+            "answer": "POTENTIAL WORDING DIFFERENCE\n\nDifferent sick-leave wording values or descriptions were found in the documents.\n\nDocument 1:\nAnswer: 10 working days of sick leave\nSource: IntelliSearch_Test_Employee_Handbook.pdf\nPages: 3\n\nDocument 2:\nAnswer: 10 days of paid sick leave\nSource: company_policy.pdf\nPages: 2\n\nConclusion:\nThe documents state the same numerical entitlement, but describe it with different or incomplete qualifiers. This is not enough evidence to conclude that the policies contradict each other. Confirm the intended meaning if working-day or payment status matters.",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "company_policy.pdf, Page 2",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "company_policy.pdf, Page 2",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "company_policy.pdf, Page 2",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 2,
+            "total_actual_citations": 2,
+            "total_matched_citations": 2
+        },
+        {
+            "question": "When may Northstar HR request a medical certificate for sick leave?",
+            "expected_behavior": "direct",
+            "answer": "For sick leave exceeding two consecutive working days, HR may request supporting documentation.\nThe Employee Handbook specifically states that HR may request a medical certificate.\nThe Company Policy refers to reasonable supporting documentation, subject to applicable law and company procedures.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 3\n  Evidence: If an illness lasts more than 2 consecutive working days, Human Resources may request a medical certificate.\n- company_policy.pdf, Page 2\n  Evidence: ence of more than two consecutive working days, HR may request reasonable supporting documentation, subject to applicable law and company procedures.\n- company_policy.pdf, Page 2\n  Evidence: For an absence of more than two consecutive working days, HR may request reasonable supporting documentation,",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": false,
+            "citation_precision": 0.5,
+            "citation_recall": 1.0,
+            "citation_f1": 0.6667,
+            "exact_citation_match": false,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "company_policy.pdf, Page 2",
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [
+                "company_policy.pdf, Page 2"
+            ],
+            "total_expected_citations": 1,
+            "total_actual_citations": 2,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What is the remote-work rule for Northstar employees during their first 30 calendar days?",
+            "expected_behavior": "direct",
+            "answer": "New employees in their first 30 calendar days are normally expected to work from the office unless an exception is approved by the department head.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What security connection must Northstar employees use to access internal systems remotely?",
+            "expected_behavior": "direct",
+            "answer": "Employees must use the approved VPN when accessing internal systems.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 3",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 3"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What supporting documents are required for Northstar expense claims?",
+            "expected_behavior": "direct",
+            "answer": "Each Northstar expense claim must include an itemized receipt, the business purpose, and the relevant project or cost centre.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 4",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What additional approval is needed for Northstar expense claims above INR 10,000?",
+            "expected_behavior": "direct",
+            "answer": "Northstar expense claims above INR 10,000 require additional approval from the department head.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 4",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "Are personal purchases reimbursable under Northstar's expense policy?",
+            "expected_behavior": "direct",
+            "answer": "Personal purchases are not reimbursable under Northstar's expense policy.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 4",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "Who should approve Northstar domestic travel before tickets are booked?",
+            "expected_behavior": "direct",
+            "answer": "The employee's manager must approve Northstar domestic travel before tickets are booked.\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 4",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 4"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        },
+        {
+            "question": "What factors are considered in Northstar formal performance reviews?",
+            "expected_behavior": "direct",
+            "answer": "Northstar formal performance reviews consider:\n- Delivery against agreed goals\n- Quality of work\n- Collaboration\n- Communication\n- Learning progress\n\nSources:\n- IntelliSearch_Test_Employee_Handbook.pdf, Page 5",
+            "behavior_pass": true,
+            "facts_pass": true,
+            "citation_pass": true,
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "citation_f1": 1.0,
+            "exact_citation_match": true,
+            "expected_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "actual_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "matched_citations": [
+                "intellisearch_test_employee_handbook.pdf, Page 5"
+            ],
+            "missing_citations": [],
+            "unexpected_citations": [],
+            "total_expected_citations": 1,
+            "total_actual_citations": 1,
+            "total_matched_citations": 1
+        }
+    ]
+}

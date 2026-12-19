@@ -1,0 +1,1212 @@
+[
+    {
+        "question": "How many days per week can eligible employees work remotely?",
+        "hybrid_candidate_count": 20,
+        "reranked_candidate_count": 20,
+        "expected_page_diagnostics": [
+            {
+                "source": "cedarline_analytics_test_policy_handbook (1).pdf",
+                "page": 4,
+                "hybrid_chunk_ranks": [
+                    3,
+                    9,
+                    20
+                ],
+                "reranked_chunk_ranks": [
+                    2,
+                    9,
+                    16
+                ],
+                "unique_page_rank": 2,
+                "in_current_pipeline_top_5": true,
+                "in_all_reranked_unique_top_5": true
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2,
+                "hybrid_chunk_ranks": [
+                    4,
+                    8,
+                    15,
+                    16,
+                    18
+                ],
+                "reranked_chunk_ranks": [
+                    4,
+                    5,
+                    10,
+                    13,
+                    15
+                ],
+                "unique_page_rank": 3,
+                "in_current_pipeline_top_5": true,
+                "in_all_reranked_unique_top_5": true
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4,
+                "hybrid_chunk_ranks": [
+                    6,
+                    17
+                ],
+                "reranked_chunk_ranks": [
+                    6,
+                    18
+                ],
+                "unique_page_rank": 4,
+                "in_current_pipeline_top_5": false,
+                "in_all_reranked_unique_top_5": true
+            },
+            {
+                "source": "intellisearch_test_employee_handbook.pdf",
+                "page": 3,
+                "hybrid_chunk_ranks": [
+                    1,
+                    2,
+                    10,
+                    11
+                ],
+                "reranked_chunk_ranks": [
+                    1,
+                    3,
+                    7,
+                    17
+                ],
+                "unique_page_rank": 1,
+                "in_current_pipeline_top_5": true,
+                "in_all_reranked_unique_top_5": true
+            }
+        ],
+        "hybrid_candidates": [
+            {
+                "rank": 1,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 7.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.686713,
+                    "faiss_score": 0.686713,
+                    "bm25_score": 11.613853,
+                    "rrf_score": 0.032522
+                }
+            },
+            {
+                "rank": 2,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 6.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.626906,
+                    "faiss_score": 0.626906,
+                    "bm25_score": 10.862025,
+                    "rrf_score": 0.031498
+                }
+            },
+            {
+                "rank": 3,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 74.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.630221,
+                    "faiss_score": 0.630221,
+                    "bm25_score": 10.369933,
+                    "rrf_score": 0.031258
+                }
+            },
+            {
+                "rank": 4,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 23.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.618631,
+                    "faiss_score": 0.618631,
+                    "bm25_score": 10.572986,
+                    "rrf_score": 0.03101
+                }
+            },
+            {
+                "rank": 5,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1,
+                "scores": {
+                    "chunk_id": 1.0,
+                    "page_number": 1.0,
+                    "similarity_score": 0.641479,
+                    "faiss_score": 0.641479,
+                    "bm25_score": 5.46431,
+                    "rrf_score": 0.030622
+                }
+            },
+            {
+                "rank": 6,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 35.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.423124,
+                    "faiss_score": 0.423124,
+                    "bm25_score": 16.040092,
+                    "rrf_score": 0.029907
+                }
+            },
+            {
+                "rank": 7,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 15.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.489433,
+                    "faiss_score": 0.489433,
+                    "bm25_score": 7.161727,
+                    "rrf_score": 0.029644
+                }
+            },
+            {
+                "rank": 8,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 24.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.494062,
+                    "faiss_score": 0.494062,
+                    "bm25_score": 6.147966,
+                    "rrf_score": 0.029631
+                }
+            },
+            {
+                "rank": 9,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 73.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.374001,
+                    "faiss_score": 0.374001,
+                    "bm25_score": 5.887546,
+                    "rrf_score": 0.027526
+                }
+            },
+            {
+                "rank": 10,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 5.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.47734,
+                    "faiss_score": 0.47734,
+                    "bm25_score": 3.165451,
+                    "rrf_score": 0.026944
+                }
+            },
+            {
+                "rank": 11,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 8.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.424033,
+                    "faiss_score": 0.424033,
+                    "bm25_score": 3.34572,
+                    "rrf_score": 0.026686
+                }
+            },
+            {
+                "rank": 12,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 25.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.542483,
+                    "faiss_score": 0.542483,
+                    "bm25_score": 2.198849,
+                    "rrf_score": 0.026515
+                }
+            },
+            {
+                "rank": 13,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 36.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.384061,
+                    "faiss_score": 0.384061,
+                    "bm25_score": 2.819655,
+                    "rrf_score": 0.025182
+                }
+            },
+            {
+                "rank": 14,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 16.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.244583,
+                    "faiss_score": 0.244583,
+                    "bm25_score": 3.418473,
+                    "rrf_score": 0.025098
+                }
+            },
+            {
+                "rank": 15,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 21.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.403598,
+                    "faiss_score": 0.403598,
+                    "bm25_score": 2.674554,
+                    "rrf_score": 0.025063
+                }
+            },
+            {
+                "rank": 16,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 22.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.428334,
+                    "faiss_score": 0.428334,
+                    "bm25_score": 2.009834,
+                    "rrf_score": 0.025
+                }
+            },
+            {
+                "rank": 17,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 31.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.244373,
+                    "faiss_score": 0.244373,
+                    "bm25_score": 3.176802,
+                    "rrf_score": 0.024448
+                }
+            },
+            {
+                "rank": 18,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 19.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.502025,
+                    "faiss_score": 0.502025,
+                    "rrf_score": 0.014925
+                }
+            },
+            {
+                "rank": 19,
+                "source": "fb5a3f8370f6416481d8b47041780a06_OOPD____Assignment_3____2026-1.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 61.0,
+                    "page_number": 5.0,
+                    "bm25_score": 4.485116,
+                    "rrf_score": 0.014286
+                }
+            },
+            {
+                "rank": 20,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 75.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.449718,
+                    "faiss_score": 0.449718,
+                    "rrf_score": 0.014085
+                }
+            }
+        ],
+        "reranked_candidates": [
+            {
+                "rank": 1,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 7.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.686713,
+                    "faiss_score": 0.686713,
+                    "bm25_score": 11.613853,
+                    "rrf_score": 0.032522,
+                    "rerank_score": 10.04475
+                }
+            },
+            {
+                "rank": 2,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 74.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.630221,
+                    "faiss_score": 0.630221,
+                    "bm25_score": 10.369933,
+                    "rrf_score": 0.031258,
+                    "rerank_score": 8.593705
+                }
+            },
+            {
+                "rank": 3,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 6.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.626906,
+                    "faiss_score": 0.626906,
+                    "bm25_score": 10.862025,
+                    "rrf_score": 0.031498,
+                    "rerank_score": 7.633143
+                }
+            },
+            {
+                "rank": 4,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 23.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.618631,
+                    "faiss_score": 0.618631,
+                    "bm25_score": 10.572986,
+                    "rrf_score": 0.03101,
+                    "rerank_score": 5.225919
+                }
+            },
+            {
+                "rank": 5,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 24.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.494062,
+                    "faiss_score": 0.494062,
+                    "bm25_score": 6.147966,
+                    "rrf_score": 0.029631,
+                    "rerank_score": 4.208965
+                }
+            },
+            {
+                "rank": 6,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 35.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.423124,
+                    "faiss_score": 0.423124,
+                    "bm25_score": 16.040092,
+                    "rrf_score": 0.029907,
+                    "rerank_score": 3.699376
+                }
+            },
+            {
+                "rank": 7,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 5.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.47734,
+                    "faiss_score": 0.47734,
+                    "bm25_score": 3.165451,
+                    "rrf_score": 0.026944,
+                    "rerank_score": 3.053273
+                }
+            },
+            {
+                "rank": 8,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1,
+                "scores": {
+                    "chunk_id": 1.0,
+                    "page_number": 1.0,
+                    "similarity_score": 0.641479,
+                    "faiss_score": 0.641479,
+                    "bm25_score": 5.46431,
+                    "rrf_score": 0.030622,
+                    "rerank_score": 2.850431
+                }
+            },
+            {
+                "rank": 9,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 73.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.374001,
+                    "faiss_score": 0.374001,
+                    "bm25_score": 5.887546,
+                    "rrf_score": 0.027526,
+                    "rerank_score": -1.763251
+                }
+            },
+            {
+                "rank": 10,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 22.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.428334,
+                    "faiss_score": 0.428334,
+                    "bm25_score": 2.009834,
+                    "rrf_score": 0.025,
+                    "rerank_score": -1.919461
+                }
+            },
+            {
+                "rank": 11,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 15.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.489433,
+                    "faiss_score": 0.489433,
+                    "bm25_score": 7.161727,
+                    "rrf_score": 0.029644,
+                    "rerank_score": -2.319468
+                }
+            },
+            {
+                "rank": 12,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 25.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.542483,
+                    "faiss_score": 0.542483,
+                    "bm25_score": 2.198849,
+                    "rrf_score": 0.026515,
+                    "rerank_score": -2.432164
+                }
+            },
+            {
+                "rank": 13,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 19.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.502025,
+                    "faiss_score": 0.502025,
+                    "rrf_score": 0.014925,
+                    "rerank_score": -3.584817
+                }
+            },
+            {
+                "rank": 14,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 36.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.384061,
+                    "faiss_score": 0.384061,
+                    "bm25_score": 2.819655,
+                    "rrf_score": 0.025182,
+                    "rerank_score": -3.671786
+                }
+            },
+            {
+                "rank": 15,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 21.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.403598,
+                    "faiss_score": 0.403598,
+                    "bm25_score": 2.674554,
+                    "rrf_score": 0.025063,
+                    "rerank_score": -3.997553
+                }
+            },
+            {
+                "rank": 16,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 75.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.449718,
+                    "faiss_score": 0.449718,
+                    "rrf_score": 0.014085,
+                    "rerank_score": -4.182531
+                }
+            },
+            {
+                "rank": 17,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 8.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.424033,
+                    "faiss_score": 0.424033,
+                    "bm25_score": 3.34572,
+                    "rrf_score": 0.026686,
+                    "rerank_score": -5.966863
+                }
+            },
+            {
+                "rank": 18,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 31.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.244373,
+                    "faiss_score": 0.244373,
+                    "bm25_score": 3.176802,
+                    "rrf_score": 0.024448,
+                    "rerank_score": -9.046415
+                }
+            },
+            {
+                "rank": 19,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 16.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.244583,
+                    "faiss_score": 0.244583,
+                    "bm25_score": 3.418473,
+                    "rrf_score": 0.025098,
+                    "rerank_score": -10.307901
+                }
+            },
+            {
+                "rank": 20,
+                "source": "fb5a3f8370f6416481d8b47041780a06_OOPD____Assignment_3____2026-1.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 61.0,
+                    "page_number": 5.0,
+                    "bm25_score": 4.485116,
+                    "rrf_score": 0.014286,
+                    "rerank_score": -11.313972
+                }
+            }
+        ]
+    },
+    {
+        "question": "What is the yearly learning and certification allowance?",
+        "hybrid_candidate_count": 20,
+        "reranked_candidate_count": 20,
+        "expected_page_diagnostics": [
+            {
+                "source": "cedarline_analytics_test_policy_handbook (1).pdf",
+                "page": 4,
+                "hybrid_chunk_ranks": [
+                    6
+                ],
+                "reranked_chunk_ranks": [
+                    6
+                ],
+                "unique_page_rank": 5,
+                "in_current_pipeline_top_5": false,
+                "in_all_reranked_unique_top_5": true
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4,
+                "hybrid_chunk_ranks": [
+                    2,
+                    18,
+                    20
+                ],
+                "reranked_chunk_ranks": [
+                    2,
+                    9,
+                    15
+                ],
+                "unique_page_rank": 2,
+                "in_current_pipeline_top_5": true,
+                "in_all_reranked_unique_top_5": true
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5,
+                "hybrid_chunk_ranks": [
+                    3,
+                    15
+                ],
+                "reranked_chunk_ranks": [
+                    3,
+                    14
+                ],
+                "unique_page_rank": 3,
+                "in_current_pipeline_top_5": true,
+                "in_all_reranked_unique_top_5": true
+            },
+            {
+                "source": "intellisearch_test_employee_handbook.pdf",
+                "page": 4,
+                "hybrid_chunk_ranks": [
+                    1,
+                    8,
+                    11
+                ],
+                "reranked_chunk_ranks": [
+                    1,
+                    10,
+                    17
+                ],
+                "unique_page_rank": 1,
+                "in_current_pipeline_top_5": true,
+                "in_all_reranked_unique_top_5": true
+            }
+        ],
+        "hybrid_candidates": [
+            {
+                "rank": 1,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 9.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.601706,
+                    "faiss_score": 0.601706,
+                    "bm25_score": 12.446003,
+                    "rrf_score": 0.032258
+                }
+            },
+            {
+                "rank": 2,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 31.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.693206,
+                    "faiss_score": 0.693206,
+                    "bm25_score": 9.947412,
+                    "rrf_score": 0.032018
+                }
+            },
+            {
+                "rank": 3,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 36.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.548983,
+                    "faiss_score": 0.548983,
+                    "bm25_score": 12.427554,
+                    "rrf_score": 0.031746
+                }
+            },
+            {
+                "rank": 4,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 15.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.342323,
+                    "faiss_score": 0.342323,
+                    "bm25_score": 12.542011,
+                    "rrf_score": 0.031319
+                }
+            },
+            {
+                "rank": 5,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 16.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.478949,
+                    "faiss_score": 0.478949,
+                    "bm25_score": 6.632538,
+                    "rrf_score": 0.030536
+                }
+            },
+            {
+                "rank": 6,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 73.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.491258,
+                    "faiss_score": 0.491258,
+                    "bm25_score": 4.825684,
+                    "rrf_score": 0.030118
+                }
+            },
+            {
+                "rank": 7,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 78.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.318867,
+                    "faiss_score": 0.318867,
+                    "bm25_score": 6.925816,
+                    "rrf_score": 0.029877
+                }
+            },
+            {
+                "rank": 8,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 10.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.262044,
+                    "faiss_score": 0.262044,
+                    "bm25_score": 5.9291,
+                    "rrf_score": 0.028039
+                }
+            },
+            {
+                "rank": 9,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1,
+                "scores": {
+                    "chunk_id": 1.0,
+                    "page_number": 1.0,
+                    "similarity_score": 0.393919,
+                    "faiss_score": 0.393919,
+                    "bm25_score": 3.449453,
+                    "rrf_score": 0.0272
+                }
+            },
+            {
+                "rank": 10,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 68.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.250144,
+                    "faiss_score": 0.250144,
+                    "bm25_score": 4.755736,
+                    "rrf_score": 0.027106
+                }
+            },
+            {
+                "rank": 11,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 11.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.268966,
+                    "faiss_score": 0.268966,
+                    "bm25_score": 3.53818,
+                    "rrf_score": 0.026014
+                }
+            },
+            {
+                "rank": 12,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 2.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.178862,
+                    "faiss_score": 0.178862,
+                    "bm25_score": 3.984239,
+                    "rrf_score": 0.025125
+                }
+            },
+            {
+                "rank": 13,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 13.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.182791,
+                    "faiss_score": 0.182791,
+                    "bm25_score": 3.529836,
+                    "rrf_score": 0.023709
+                }
+            },
+            {
+                "rank": 14,
+                "source": "fb5a3f8370f6416481d8b47041780a06_OOPD____Assignment_3____2026-1.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 55.0,
+                    "page_number": 4.0,
+                    "bm25_score": 6.018115,
+                    "rrf_score": 0.014925
+                }
+            },
+            {
+                "rank": 15,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 37.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.323591,
+                    "faiss_score": 0.323591,
+                    "rrf_score": 0.014706
+                }
+            },
+            {
+                "rank": 16,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 5.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.297521,
+                    "faiss_score": 0.297521,
+                    "rrf_score": 0.014286
+                }
+            },
+            {
+                "rank": 17,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 76.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.283995,
+                    "faiss_score": 0.283995,
+                    "rrf_score": 0.014085
+                }
+            },
+            {
+                "rank": 18,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 33.0,
+                    "page_number": 4.0,
+                    "bm25_score": 4.07863,
+                    "rrf_score": 0.014085
+                }
+            },
+            {
+                "rank": 19,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 77.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.275765,
+                    "faiss_score": 0.275765,
+                    "rrf_score": 0.013889
+                }
+            },
+            {
+                "rank": 20,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 32.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.270948,
+                    "faiss_score": 0.270948,
+                    "rrf_score": 0.013699
+                }
+            }
+        ],
+        "reranked_candidates": [
+            {
+                "rank": 1,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 9.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.601706,
+                    "faiss_score": 0.601706,
+                    "bm25_score": 12.446003,
+                    "rrf_score": 0.032258,
+                    "rerank_score": 6.327206
+                }
+            },
+            {
+                "rank": 2,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 31.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.693206,
+                    "faiss_score": 0.693206,
+                    "bm25_score": 9.947412,
+                    "rrf_score": 0.032018,
+                    "rerank_score": 5.003253
+                }
+            },
+            {
+                "rank": 3,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 36.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.548983,
+                    "faiss_score": 0.548983,
+                    "bm25_score": 12.427554,
+                    "rrf_score": 0.031746,
+                    "rerank_score": 3.225627
+                }
+            },
+            {
+                "rank": 4,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 16.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.478949,
+                    "faiss_score": 0.478949,
+                    "bm25_score": 6.632538,
+                    "rrf_score": 0.030536,
+                    "rerank_score": 0.256697
+                }
+            },
+            {
+                "rank": 5,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 15.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.342323,
+                    "faiss_score": 0.342323,
+                    "bm25_score": 12.542011,
+                    "rrf_score": 0.031319,
+                    "rerank_score": -0.000219
+                }
+            },
+            {
+                "rank": 6,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 73.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.491258,
+                    "faiss_score": 0.491258,
+                    "bm25_score": 4.825684,
+                    "rrf_score": 0.030118,
+                    "rerank_score": -0.161895
+                }
+            },
+            {
+                "rank": 7,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 78.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.318867,
+                    "faiss_score": 0.318867,
+                    "bm25_score": 6.925816,
+                    "rrf_score": 0.029877,
+                    "rerank_score": -8.279999
+                }
+            },
+            {
+                "rank": 8,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1,
+                "scores": {
+                    "chunk_id": 1.0,
+                    "page_number": 1.0,
+                    "similarity_score": 0.393919,
+                    "faiss_score": 0.393919,
+                    "bm25_score": 3.449453,
+                    "rrf_score": 0.0272,
+                    "rerank_score": -9.38065
+                }
+            },
+            {
+                "rank": 9,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 32.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.270948,
+                    "faiss_score": 0.270948,
+                    "rrf_score": 0.013699,
+                    "rerank_score": -9.909085
+                }
+            },
+            {
+                "rank": 10,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 10.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.262044,
+                    "faiss_score": 0.262044,
+                    "bm25_score": 5.9291,
+                    "rrf_score": 0.028039,
+                    "rerank_score": -10.334591
+                }
+            },
+            {
+                "rank": 11,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 13.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.182791,
+                    "faiss_score": 0.182791,
+                    "bm25_score": 3.529836,
+                    "rrf_score": 0.023709,
+                    "rerank_score": -10.921516
+                }
+            },
+            {
+                "rank": 12,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3,
+                "scores": {
+                    "chunk_id": 5.0,
+                    "page_number": 3.0,
+                    "similarity_score": 0.297521,
+                    "faiss_score": 0.297521,
+                    "rrf_score": 0.014286,
+                    "rerank_score": -10.9434
+                }
+            },
+            {
+                "rank": 13,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 68.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.250144,
+                    "faiss_score": 0.250144,
+                    "bm25_score": 4.755736,
+                    "rrf_score": 0.027106,
+                    "rerank_score": -10.995686
+                }
+            },
+            {
+                "rank": 14,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 37.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.323591,
+                    "faiss_score": 0.323591,
+                    "rrf_score": 0.014706,
+                    "rerank_score": -11.116232
+                }
+            },
+            {
+                "rank": 15,
+                "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 33.0,
+                    "page_number": 4.0,
+                    "bm25_score": 4.07863,
+                    "rrf_score": 0.014085,
+                    "rerank_score": -11.138373
+                }
+            },
+            {
+                "rank": 16,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2,
+                "scores": {
+                    "chunk_id": 2.0,
+                    "page_number": 2.0,
+                    "similarity_score": 0.178862,
+                    "faiss_score": 0.178862,
+                    "bm25_score": 3.984239,
+                    "rrf_score": 0.025125,
+                    "rerank_score": -11.255174
+                }
+            },
+            {
+                "rank": 17,
+                "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 11.0,
+                    "page_number": 4.0,
+                    "similarity_score": 0.268966,
+                    "faiss_score": 0.268966,
+                    "bm25_score": 3.53818,
+                    "rrf_score": 0.026014,
+                    "rerank_score": -11.269447
+                }
+            },
+            {
+                "rank": 18,
+                "source": "fb5a3f8370f6416481d8b47041780a06_OOPD____Assignment_3____2026-1.pdf",
+                "page": 4,
+                "scores": {
+                    "chunk_id": 55.0,
+                    "page_number": 4.0,
+                    "bm25_score": 6.018115,
+                    "rrf_score": 0.014925,
+                    "rerank_score": -11.335785
+                }
+            },
+            {
+                "rank": 19,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 77.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.275765,
+                    "faiss_score": 0.275765,
+                    "rrf_score": 0.013889,
+                    "rerank_score": -11.341618
+                }
+            },
+            {
+                "rank": 20,
+                "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5,
+                "scores": {
+                    "chunk_id": 76.0,
+                    "page_number": 5.0,
+                    "similarity_score": 0.283995,
+                    "faiss_score": 0.283995,
+                    "rrf_score": 0.014085,
+                    "rerank_score": -11.414041
+                }
+            }
+        ]
+    }
+]

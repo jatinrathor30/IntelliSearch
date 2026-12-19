@@ -1,0 +1,237 @@
+
+[
+    {
+        "question": "What is the hotel reimbursement limit per night?",
+        "expected_answer": "INR 5,200 per night versus INR 4,500 per night",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "5,200",
+            "4,500"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ]
+    },
+    {
+        "question": "How many annual leave days do full-time employees receive?",
+        "expected_answer": "22 working days versus 20 working days versus 18 days",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "22",
+            "20",
+            "18"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ]
+    },
+    {
+        "question": "How many days per week can eligible employees work remotely?",
+        "expected_answer": "Up to 3 versus up to 2 days per week",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "3",
+            "2"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ]
+    },
+    {
+        "question": "What is the yearly learning and certification allowance?",
+        "expected_answer": "INR 30,000 versus INR 25,000 versus INR 20,000",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "30,000",
+            "25,000",
+            "20,000"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            }
+        ]
+    },
+    {
+        "question": "When are formal performance reviews conducted?",
+        "expected_answer": "June and December",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "June",
+            "December"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 5,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ]
+    }
+]

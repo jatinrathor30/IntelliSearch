@@ -1,0 +1,2498 @@
+{
+    "total_questions": 42,
+    "k": 5,
+    "retrieval_configuration": {
+        "candidate_k": 30,
+        "hybrid_top_k": 20,
+        "rerank_top_k": 10,
+        "rrf_k": 60,
+        "source_aware_ordering": true
+    },
+    "precision_at_1": 1.0,
+    "precision_at_k": 0.314285714285714,
+    "recall_at_5": 0.9845238095238096,
+    "recall_at_10": 0.9952380952380951,
+    "hit_rate_at_5": 1.0,
+    "mrr_at_k": 1.0,
+    "ndcg_at_k": 0.9825998423586184,
+    "results": [
+        {
+            "question": "What is the hotel reimbursement limit per night?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.4,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 6.6928205490112305
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 5.692716598510742
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -7.427203178405762
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -10.493671417236328
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -11.097137451171875
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -11.110519409179688
+                }
+            ]
+        },
+        {
+            "question": "How many annual leave days do full-time employees receive?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.8,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 9.471015930175781
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 9.196553230285645
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 8.935565948486328
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 8.269234657287598
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": 5.91246223449707
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": 3.123234272003174
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -1.4515867233276367
+                }
+            ]
+        },
+        {
+            "question": "How many days per week can eligible employees work remotely?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 10.044750213623047
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 8.593705177307129
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 5.225918769836426
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 3.699376106262207
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": true,
+                    "rerank_score": 2.850430727005005
+                }
+            ]
+        },
+        {
+            "question": "What is the yearly learning and certification allowance?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.8,
+            "recall_at_5": 0.8,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 0.8539316501572937,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 6.327205657958984
+                },
+                {
+                    "rank": 2,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 5.003252983093262
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 3.2256274223327637
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": 0.2566966116428375
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": -0.1618950366973877
+                },
+                {
+                    "rank": 6,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -8.279998779296875
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": true,
+                    "rerank_score": -9.38064956665039
+                }
+            ]
+        },
+        {
+            "question": "When are formal performance reviews conducted?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.6,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 8.03288459777832
+                },
+                {
+                    "rank": 2,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 7.786569595336914
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 6.829678535461426
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -7.572271823883057
+                },
+                {
+                    "rank": 5,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -10.09166145324707
+                },
+                {
+                    "rank": 6,
+                    "source": "fb5a3f8370f6416481d8b47041780a06_OOPD____Assignment_3____2026-1.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -10.609930038452148
+                }
+            ]
+        },
+        {
+            "question": "What is the daily meal allowance during approved domestic business travel?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 7.122088432312012
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -1.3639708757400513
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -5.945625305175781
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -6.4402265548706055
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -10.620393753051758
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -10.668739318847656
+                }
+            ]
+        },
+        {
+            "question": "How long do employees have to submit Cedarline expense claims after a trip ends?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 5.260909080505371
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 0.5786838531494141
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -6.137167930603027
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 2.3046791553497314
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 1.2734475135803223
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -0.4140195846557617
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -6.162095069885254
+                }
+            ]
+        },
+        {
+            "question": "Which local transportation costs can be reimbursed under Cedarline policy?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 5.20521354675293
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -6.386841773986816
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -8.035316467285156
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -8.351278305053711
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -9.500364303588867
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -7.336429595947266
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -8.148178100585938
+                }
+            ]
+        },
+        {
+            "question": "Are premium or luxury vehicle categories reimbursable under Cedarline policy?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 7.152945518493652
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -7.932611465454102
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -8.076249122619629
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -8.265524864196777
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -8.627397537231445
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -7.393177509307861
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -9.276659965515137
+                }
+            ]
+        },
+        {
+            "question": "Who must approve a Cedarline hotel booking above the nightly cap?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 4.317809104919434
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -5.010158538818359
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -6.170723915100098
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -6.464025497436523
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -10.766023635864258
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -0.6198830604553223
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -10.95543098449707
+                },
+                {
+                    "rank": 8,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -11.161813735961914
+                }
+            ]
+        },
+        {
+            "question": "Which company systems require MFA under Cedarline policy?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 5.334267616271973
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -1.2106013298034668
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -3.0368237495422363
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -3.8144493103027344
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -4.032443046569824
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -9.779145240783691
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -10.320592880249023
+                },
+                {
+                    "rank": 8,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -9.386899948120117
+                },
+                {
+                    "rank": 9,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -10.192779541015625
+                }
+            ]
+        },
+        {
+            "question": "What is the minimum password length under Cedarline policy?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": -0.2260706126689911
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -4.405368804931641
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -6.906545639038086
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -7.1072258949279785
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -8.36901569366455
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -11.04726505279541
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -11.183276176452637
+                },
+                {
+                    "rank": 8,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -11.289403915405273
+                },
+                {
+                    "rank": 9,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -11.316083908081055
+                }
+            ]
+        },
+        {
+            "question": "How soon must a lost or stolen Cedarline company laptop or phone be reported?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 7.043938636779785
+                },
+                {
+                    "rank": 2,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": 1.1779024600982666
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -8.161090850830078
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": 3.0743165016174316
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": 2.2759172916412354
+                }
+            ]
+        },
+        {
+            "question": "What is Cedarline's default rule for USB storage?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": -4.240727424621582
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -8.582413673400879
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -8.86644172668457
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -9.515317916870117
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -9.708398818969727
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -11.017288208007812
+                },
+                {
+                    "rank": 7,
+                    "source": "fb5a3f8370f6416481d8b47041780a06_OOPD____Assignment_3____2026-1.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -11.193832397460938
+                },
+                {
+                    "rank": 8,
+                    "source": "fb5a3f8370f6416481d8b47041780a06_OOPD____Assignment_3____2026-1.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -11.221199035644531
+                },
+                {
+                    "rank": 9,
+                    "source": "fb5a3f8370f6416481d8b47041780a06_OOPD____Assignment_3____2026-1.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -11.351776123046875
+                }
+            ]
+        },
+        {
+            "question": "Who must approve an exception to Cedarline's USB storage restriction?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": -1.8266031742095947
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -4.591076850891113
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -5.434600830078125
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -6.66989803314209
+                },
+                {
+                    "rank": 5,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -7.441124439239502
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -7.731502532958984
+                }
+            ]
+        },
+        {
+            "question": "How should Cedarline employees report suspected phishing or accidental data disclosure?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 2.9925990104675293
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -3.566023588180542
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -5.0976972579956055
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": 5.3803911209106445
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": 3.3128514289855957
+                }
+            ]
+        },
+        {
+            "question": "How many weeks of temporary adjusted scheduling may a returning parent request under Cedarline policy?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 4.058938026428223
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -7.398274898529053
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -4.272591590881348
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -6.516561985015869
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -8.073579788208008
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -8.53187370300293
+                }
+            ]
+        },
+        {
+            "question": "What core collaboration hours must Cedarline remote employees remain available during?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.4,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 0.9197207891481876,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 6.700139999389648
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -7.047782897949219
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 6.812374114990234
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -2.4151785373687744
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -6.180719375610352
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -7.195974349975586
+                }
+            ]
+        },
+        {
+            "question": "What is the Cedarline annual leave entitlement for eligible full-time employees?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.6,
+            "recall_at_5": 0.75,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 0.7095272044910244,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 6.380989074707031
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -5.4322638511657715
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -5.470880508422852
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": -0.5756626725196838
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": -2.2582809925079346
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": -2.283090114593506
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -2.502452850341797
+                }
+            ]
+        },
+        {
+            "question": "What is the Cedarline remote-work allowance per week?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.8,
+            "recall_at_5": 0.8,
+            "recall_at_10": 0.8,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 0.7860137352654724,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": -0.6611315011978149
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -3.730055332183838
+                },
+                {
+                    "rank": 3,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 0.792847752571106
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": true,
+                    "rerank_score": -1.702193021774292
+                },
+                {
+                    "rank": 5,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": -5.73326301574707
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -8.592546463012695
+                }
+            ]
+        },
+        {
+            "question": "What purchase approval is required for a standard purchase up to INR 10,000 under Cedarline policy?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 5.694769859313965
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 0.8748269081115723
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": 0.23381701111793518
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -5.820501327514648
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 1.0494091510772705
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -2.210326671600342
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -4.954463958740234
+                }
+            ]
+        },
+        {
+            "question": "Who must approve a standard Cedarline purchase between INR 10,001 and INR 50,000?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 6.11288595199585
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 0.14674021303653717
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -0.30733656883239746
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -6.089917182922363
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 1.072257399559021
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -5.065892696380615
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -6.529933452606201
+                }
+            ]
+        },
+        {
+            "question": "Who must approve a standard Cedarline purchase above INR 50,000?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 5.852436065673828
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": 1.2866854667663574
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 0.6112059950828552
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -5.463510036468506
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 1.8170884847640991
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -4.7498321533203125
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -6.258789539337158
+                }
+            ]
+        },
+        {
+            "question": "What is the maximum emergency purchase a Cedarline department head may authorise?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 3.988624334335327
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -4.927393913269043
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -5.549428939819336
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -8.890497207641602
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -9.400365829467773
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -8.163585662841797
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -10.691946029663086
+                }
+            ]
+        },
+        {
+            "question": "Within how many working days must Cedarline emergency purchase approval be recorded?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 4.346551895141602
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 0.09982296824455261
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -4.611699104309082
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -2.1844935417175293
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -2.258232831954956
+                }
+            ]
+        },
+        {
+            "question": "What must be completed before a new software or cloud subscription is purchased under Cedarline policy?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 6.250557899475098
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -4.208069801330566
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -4.691936016082764
+                },
+                {
+                    "rank": 4,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -5.317787170410156
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -6.795816421508789
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -7.467499256134033
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -9.070244789123535
+                },
+                {
+                    "rank": 8,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -10.189525604248047
+                }
+            ]
+        },
+        {
+            "question": "What are Northstar's standard office hours from Monday to Friday?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 8.406820297241211
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 5.091800689697266
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 4.361615180969238
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 1.2616603374481201
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": true,
+                    "rerank_score": 0.2106514871120453
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -2.5033063888549805
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -3.331406593322754
+                }
+            ]
+        },
+        {
+            "question": "How long should Northstar employees take for lunch?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 8.799942016601562
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": 3.127471923828125
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -2.5800464153289795
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -3.9825658798217773
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -5.209968090057373
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -5.788510322570801
+                },
+                {
+                    "rank": 7,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -6.069657802581787
+                },
+                {
+                    "rank": 8,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -6.244131088256836
+                }
+            ]
+        },
+        {
+            "question": "How late may a Northstar employee expect to arrive before notifying their manager?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 7.102502822875977
+                },
+                {
+                    "rank": 2,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": 3.8216001987457275
+                },
+                {
+                    "rank": 3,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": 0.37400269508361816
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -1.9975156784057617
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -4.1250410079956055
+                }
+            ]
+        },
+        {
+            "question": "What flexible start-time range may Northstar employees request?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 4.4305572509765625
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": 2.1164937019348145
+                },
+                {
+                    "rank": 3,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -3.190216541290283
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -3.750791549682617
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -5.320316791534424
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -5.707627296447754
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -6.503201007843018
+                }
+            ]
+        },
+        {
+            "question": "How far in advance should Northstar remote work be recorded in the team's shared calendar?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 4.734760284423828
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": 0.9300331473350525
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 0.2060789167881012
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -3.2007009983062744
+                },
+                {
+                    "rank": 5,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -4.582876205444336
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -5.994667053222656
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -6.182222843170166
+                }
+            ]
+        },
+        {
+            "question": "What is the annual leave carry-forward limit at Northstar?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 6.433211326599121
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -3.080467939376831
+                },
+                {
+                    "rank": 3,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -5.583211421966553
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -6.137436389923096
+                },
+                {
+                    "rank": 5,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -6.707279205322266
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -6.814908981323242
+                },
+                {
+                    "rank": 7,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -7.1056694984436035
+                }
+            ]
+        },
+        {
+            "question": "By when must Northstar carried-forward annual leave be used?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 8.387514114379883
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -2.6113786697387695
+                },
+                {
+                    "rank": 3,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -5.347260475158691
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -5.800817489624023
+                },
+                {
+                    "rank": 5,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -6.15079402923584
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -7.401898384094238
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -7.555572509765625
+                },
+                {
+                    "rank": 8,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -9.424365997314453
+                }
+            ]
+        },
+        {
+            "question": "How many working days of sick leave do Northstar employees receive per calendar year?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.4,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 8.48704719543457
+                },
+                {
+                    "rank": 2,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": true,
+                    "rerank_score": 4.382453918457031
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 2.861027240753174
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 1.8869096040725708
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": 1.589552879333496
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": 0.7683120965957642
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -1.4819073677062988
+                }
+            ]
+        },
+        {
+            "question": "When may Northstar HR request a medical certificate for sick leave?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 4.255140781402588
+                },
+                {
+                    "rank": 2,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -2.6169238090515137
+                },
+                {
+                    "rank": 3,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -3.4199471473693848
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -4.887572288513184
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -6.26903772354126
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -6.344318389892578
+                }
+            ]
+        },
+        {
+            "question": "What is the remote-work rule for Northstar employees during their first 30 calendar days?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 5.456732273101807
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": 0.6430280208587646
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": 0.47789591550827026
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -0.9220798015594482
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -1.1225874423980713
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -5.20928955078125
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -6.095726013183594
+                }
+            ]
+        },
+        {
+            "question": "What security connection must Northstar employees use to access internal systems remotely?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": true,
+                    "rerank_score": 2.90737247467041
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -0.9000104665756226
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -1.4756395816802979
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -6.291659355163574
+                }
+            ]
+        },
+        {
+            "question": "What supporting documents are required for Northstar expense claims?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 5.134235382080078
+                },
+                {
+                    "rank": 2,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": 0.6124011874198914
+                },
+                {
+                    "rank": 3,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -0.6875877976417542
+                },
+                {
+                    "rank": 4,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -1.5139663219451904
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -1.5692778825759888
+                },
+                {
+                    "rank": 6,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -3.946605682373047
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -4.788713455200195
+                }
+            ]
+        },
+        {
+            "question": "What additional approval is needed for Northstar expense claims above INR 10,000?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 4.94041633605957
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": 0.8302265405654907
+                },
+                {
+                    "rank": 3,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -1.0648398399353027
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -2.956183433532715
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -4.380721092224121
+                },
+                {
+                    "rank": 6,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -4.422680854797363
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -4.799781799316406
+                }
+            ]
+        },
+        {
+            "question": "Are personal purchases reimbursable under Northstar's expense policy?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 1.752453327178955
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -2.3236446380615234
+                },
+                {
+                    "rank": 3,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -4.339938163757324
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -6.96588134765625
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -8.329151153564453
+                },
+                {
+                    "rank": 6,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -8.996906280517578
+                }
+            ]
+        },
+        {
+            "question": "Who should approve Northstar domestic travel before tickets are booked?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": true,
+                    "rerank_score": 6.65395975112915
+                },
+                {
+                    "rank": 2,
+                    "source": "0259ab12dc4b4a78a65e6731fe69da16_Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": 1.1488500833511353
+                },
+                {
+                    "rank": 3,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -3.9422831535339355
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -4.119205474853516
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -9.166648864746094
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -9.572628021240234
+                },
+                {
+                    "rank": 7,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -10.317815780639648
+                }
+            ]
+        },
+        {
+            "question": "What factors are considered in Northstar formal performance reviews?",
+            "precision_at_1": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "hit_rate_at_5": 1.0,
+            "mrr_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "retrieved_pages": [
+                {
+                    "rank": 1,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 5,
+                    "relevant": true,
+                    "rerank_score": 6.690062522888184
+                },
+                {
+                    "rank": 2,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -2.6388583183288574
+                },
+                {
+                    "rank": 3,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 4,
+                    "relevant": false,
+                    "rerank_score": -4.055622577667236
+                },
+                {
+                    "rank": 4,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 2,
+                    "relevant": false,
+                    "rerank_score": -4.740323066711426
+                },
+                {
+                    "rank": 5,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 3,
+                    "relevant": false,
+                    "rerank_score": -5.392749786376953
+                },
+                {
+                    "rank": 6,
+                    "source": "ccb0984ca5eb4985a7d8d3fd9e4d902e_company_policy.pdf",
+                    "page": 5,
+                    "relevant": false,
+                    "rerank_score": -5.576559066772461
+                },
+                {
+                    "rank": 7,
+                    "source": "ab21446bce0f40b8b8e1a8bd80581614_IntelliSearch_Test_Employee_Handbook.pdf",
+                    "page": 1,
+                    "relevant": false,
+                    "rerank_score": -5.979628562927246
+                }
+            ]
+        }
+    ]
+}

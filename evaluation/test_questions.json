@@ -1,0 +1,1256 @@
+[
+    {
+        "question": "What is the hotel reimbursement limit per night?",
+        "expected_answer": "INR 5,200 per night versus INR 4,500 per night",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "5,200",
+            "4,500"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "category": "conflict"
+    },
+    {
+        "question": "How many annual leave days do full-time employees receive?",
+        "expected_answer": "22 working days versus 20 working days versus 18 days",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "22",
+            "20",
+            "18"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "category": "conflict"
+    },
+    {
+        "question": "How many days per week can eligible employees work remotely?",
+        "expected_answer": "Up to 3 versus up to 2 days per week",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "3",
+            "2"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "category": "conflict"
+    },
+    {
+        "question": "What is the yearly learning and certification allowance?",
+        "expected_answer": "INR 30,000 versus INR 25,000 versus INR 20,000",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "30,000",
+            "25,000",
+            "20,000"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            }
+        ],
+        "category": "conflict"
+    },
+    {
+        "question": "When are formal performance reviews conducted?",
+        "expected_answer": "June and December",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "June",
+            "December"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 5,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "category": "direct"
+    },
+    {
+        "question": "What is the daily meal allowance during approved domestic business travel?",
+        "expected_answer": "Up to INR 900 per travel day",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "900"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "category": "travel_expense"
+    },
+    {
+        "question": "How long do employees have to submit Cedarline expense claims after a trip ends?",
+        "expected_answer": "Within 30 calendar days after the trip ends",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "30 calendar days"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "category": "travel_expense"
+    },
+    {
+        "question": "Which local transportation costs can be reimbursed under Cedarline policy?",
+        "expected_answer": "Actual metro, bus and app-based taxi fares for business journeys with receipts",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "metro",
+            "bus"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "category": "travel_expense"
+    },
+    {
+        "question": "Are premium or luxury vehicle categories reimbursable under Cedarline policy?",
+        "expected_answer": "No, unless a written accessibility or safety exception is approved",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "not reimbursable"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "category": "travel_expense"
+    },
+    {
+        "question": "Who must approve a Cedarline hotel booking above the nightly cap?",
+        "expected_answer": "Finance Controller, in writing before booking",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "Finance Controller",
+            "before booking"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 2
+            }
+        ],
+        "category": "travel_expense"
+    },
+    {
+        "question": "Which company systems require MFA under Cedarline policy?",
+        "expected_answer": "Company email, source-code repositories, cloud consoles and the employee portal",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "email",
+            "source-code",
+            "cloud"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "category": "security"
+    },
+    {
+        "question": "What is the minimum password length under Cedarline policy?",
+        "expected_answer": "At least 14 characters",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "14"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "category": "security"
+    },
+    {
+        "question": "How soon must a lost or stolen Cedarline company laptop or phone be reported?",
+        "expected_answer": "Within one hour of discovery",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "one hour"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "category": "security"
+    },
+    {
+        "question": "What is Cedarline's default rule for USB storage?",
+        "expected_answer": "USB storage is blocked by default",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "blocked by default"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "category": "security"
+    },
+    {
+        "question": "Who must approve an exception to Cedarline's USB storage restriction?",
+        "expected_answer": "Information Security Manager; the device must be encrypted and company-issued",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "Information Security Manager",
+            "encrypted"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "category": "security"
+    },
+    {
+        "question": "How should Cedarline employees report suspected phishing or accidental data disclosure?",
+        "expected_answer": "Immediately using the Security Incident form, while preserving relevant messages",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "Security Incident",
+            "immediately"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 3
+            }
+        ],
+        "category": "security"
+    },
+    {
+        "question": "How many weeks of temporary adjusted scheduling may a returning parent request under Cedarline policy?",
+        "expected_answer": "Up to four weeks",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "four weeks"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            }
+        ],
+        "category": "leave_work"
+    },
+    {
+        "question": "What core collaboration hours must Cedarline remote employees remain available during?",
+        "expected_answer": "10:00 AM to 4:00 PM",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "10:00 AM",
+            "4:00 PM"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 3
+            }
+        ],
+        "category": "leave_work"
+    },
+    {
+        "question": "What is the Cedarline annual leave entitlement for eligible full-time employees?",
+        "expected_answer": "22 working days versus 20 working days versus 18 days",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "22",
+            "20",
+            "18"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "category": "conflict"
+    },
+    {
+        "question": "What is the Cedarline remote-work allowance per week?",
+        "expected_answer": "Up to two days versus up to three days per week",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "2",
+            "3"
+        ],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 4
+            }
+        ],
+        "category": "conflict"
+    },
+    {
+        "question": "What purchase approval is required for a standard purchase up to INR 10,000 under Cedarline policy?",
+        "expected_answer": "Team Manager approval",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "Team Manager"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 5,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "category": "procurement"
+    },
+    {
+        "question": "Who must approve a standard Cedarline purchase between INR 10,001 and INR 50,000?",
+        "expected_answer": "Department Head",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "Department Head"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 5,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "category": "procurement"
+    },
+    {
+        "question": "Who must approve a standard Cedarline purchase above INR 50,000?",
+        "expected_answer": "Department Head and Finance Controller",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "Department Head",
+            "Finance Controller"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 5,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "category": "procurement"
+    },
+    {
+        "question": "What is the maximum emergency purchase a Cedarline department head may authorise?",
+        "expected_answer": "Up to INR 25,000",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "25,000"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 5,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "category": "procurement"
+    },
+    {
+        "question": "Within how many working days must Cedarline emergency purchase approval be recorded?",
+        "expected_answer": "Within two working days",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "two working days"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 5,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "category": "procurement"
+    },
+    {
+        "question": "What must be completed before a new software or cloud subscription is purchased under Cedarline policy?",
+        "expected_answer": "A business owner, cost centre and security review are required",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "business owner",
+            "cost centre",
+            "security review"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+        "expected_page": 5,
+        "relevant_pages": [
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 5
+            }
+        ],
+        "category": "procurement"
+    },
+    {
+        "question": "What are Northstar's standard office hours from Monday to Friday?",
+        "expected_answer": "9:00 AM to 5:30 PM",
+        "expected_behavior": "conflict",
+        "expected_answer_contains": [],
+        "expected_conflict_values": [
+            "9:00 AM",
+            "5:30 PM",
+            "9:30 AM",
+            "6:00 PM"
+        ],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2
+            },
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 1,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 1
+            },
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2
+            },
+            {
+                "source": "Cedarline_Analytics_Test_Policy_Handbook (1).pdf",
+                "page": 4
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 5
+            }
+        ],
+        "category": "conflict"
+    },
+    {
+        "question": "How long should Northstar employees take for lunch?",
+        "expected_answer": "30 to 60 minutes",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "30",
+            "60"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2
+            }
+        ],
+        "category": "attendance"
+    },
+    {
+        "question": "How late may a Northstar employee expect to arrive before notifying their manager?",
+        "expected_answer": "More than 15 minutes late; notify the manager before the normal start time whenever possible",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "15 minutes"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2
+            }
+        ],
+        "category": "attendance"
+    },
+    {
+        "question": "What flexible start-time range may Northstar employees request?",
+        "expected_answer": "Between 8:00 AM and 10:00 AM",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "8:00 AM",
+            "10:00 AM"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 2,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 2
+            }
+        ],
+        "category": "attendance"
+    },
+    {
+        "question": "How far in advance should Northstar remote work be recorded in the team's shared calendar?",
+        "expected_answer": "By the previous working day",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "previous working day"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "category": "leave_work"
+    },
+    {
+        "question": "What is the annual leave carry-forward limit at Northstar?",
+        "expected_answer": "Up to 5 days",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "5 days"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "category": "leave_work"
+    },
+    {
+        "question": "By when must Northstar carried-forward annual leave be used?",
+        "expected_answer": "By 31 March of the following year",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "31 March"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "category": "leave_work"
+    },
+    {
+        "question": "How many working days of sick leave do Northstar employees receive per calendar year?",
+        "expected_answer": "10 working days",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "10"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            },
+            {
+                "source": "company_policy.pdf",
+                "page": 2
+            }
+        ],
+        "category": "leave_work"
+    },
+    {
+        "question": "When may Northstar HR request a medical certificate for sick leave?",
+        "expected_answer": "When an illness lasts more than 2 consecutive working days",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "2 consecutive working days"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "category": "leave_work"
+    },
+    {
+        "question": "What is the remote-work rule for Northstar employees during their first 30 calendar days?",
+        "expected_answer": "They are normally expected to work from the office unless the department head approves an exception",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "30 calendar days",
+            "office"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "category": "leave_work"
+    },
+    {
+        "question": "What security connection must Northstar employees use to access internal systems remotely?",
+        "expected_answer": "The approved VPN",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "VPN"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 3,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 3
+            }
+        ],
+        "category": "security"
+    },
+    {
+        "question": "What supporting documents are required for Northstar expense claims?",
+        "expected_answer": "An itemized receipt, business purpose and relevant project or cost centre",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "itemized receipt",
+            "business purpose",
+            "cost centre"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "category": "travel_expense"
+    },
+    {
+        "question": "What additional approval is needed for Northstar expense claims above INR 10,000?",
+        "expected_answer": "Department Head approval",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "department head"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "category": "travel_expense"
+    },
+    {
+        "question": "Are personal purchases reimbursable under Northstar's expense policy?",
+        "expected_answer": "No, personal purchases are not reimbursable",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "not reimbursable"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "category": "travel_expense"
+    },
+    {
+        "question": "Who should approve Northstar domestic travel before tickets are booked?",
+        "expected_answer": "The employee's manager",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "manager"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 4,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 4
+            }
+        ],
+        "category": "travel_expense"
+    },
+    {
+        "question": "What factors are considered in Northstar formal performance reviews?",
+        "expected_answer": "Delivery against agreed goals, quality of work, collaboration, communication and learning progress",
+        "expected_behavior": "direct",
+        "expected_answer_contains": [
+            "goals",
+            "quality",
+            "collaboration"
+        ],
+        "expected_conflict_values": [],
+        "expected_citations": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5
+            }
+        ],
+        "expected_source": "IntelliSearch_Test_Employee_Handbook.pdf",
+        "expected_page": 5,
+        "relevant_pages": [
+            {
+                "source": "IntelliSearch_Test_Employee_Handbook.pdf",
+                "page": 5
+            }
+        ],
+        "category": "performance"
+    }
+]

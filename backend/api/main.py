@@ -10,7 +10,10 @@ import numpy as np
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from pydantic import BaseModel
 from sentence_transformers import SentenceTransformer
-
+from backend.retrieval.scope_filter import (
+    extract_query_scope,
+    filter_by_company,
+)
 from backend.ingestion.pdf_loader import extract_text_from_pdf
 from backend.ingestion.text_chunker import create_chunks
 from backend.retrieval.faiss_search import (
@@ -382,6 +385,23 @@ def ask_question(request: QuestionRequest):
         )
 
     try:
+                # STEP 0: Extract company and department scope.
+        scope = extract_query_scope(query)
+
+        print("\nDetected query scope:", scope)
+
+        if len(scope["companies"]) > 1:
+            return {
+                "question": query,
+                "answer": (
+                    "Multiple companies were detected. "
+                    "Please specify one company for this question."
+                ),
+                "sources": [],
+                "authority_recommendation": None,
+                "scope": scope,
+            }
+        
         # STEP 1: Hybrid retrieval.
         print("\nSearching using FAISS + BM25...")
         results = hybrid_search(
@@ -393,6 +413,21 @@ def ask_question(request: QuestionRequest):
             top_k=HYBRID_TOP_K,
             candidate_k=CANDIDATE_K,
             rrf_k=RRF_K,
+        )
+                # STEP 1B: Remove cross-company evidence.
+        original_count = len(results)
+
+        results = filter_by_company(
+            results,
+            scope,
+        )
+
+        print(
+            "Company scope filtering:",
+            original_count,
+            "->",
+            len(results),
+            "chunks"
         )
 
         if not results:
@@ -424,7 +459,11 @@ def ask_question(request: QuestionRequest):
 
         # STEP 3: LLM answer generation.
         print("\nGenerating answer...")
-        answer = generate_answer(query, reranked_results)
+        answer = generate_answer(
+            query,
+            reranked_results,
+            conflict_chunks=results,
+        )
 
         # STEP 4: Build and apply authority recommendation.
         authority_recommendation = build_authority_recommendation(

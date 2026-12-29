@@ -78,8 +78,11 @@ def test_ask_returns_authority_resolved_answer(
         "effective_date": "2026-01-01",
         "expiry_date": "2027-12-31",
     }
-
-    monkeypatch.setattr(main, "generate_answer", lambda query, chunks: conflict_report)
+    monkeypatch.setattr(
+        main,
+        "generate_answer",
+        lambda query, chunks, conflict_chunks=None: conflict_report,
+)   
     monkeypatch.setattr(
         main,
         "build_authority_recommendation",
@@ -127,7 +130,16 @@ def test_ask_reports_ambiguity_without_selecting_a_value(
         ],
     }
 
-    monkeypatch.setattr(main, "generate_answer", lambda query, chunks: conflict_report)
+    monkeypatch.setattr(
+        main,
+        "generate_answer",
+        lambda query, chunks, conflict_chunks=None: conflict_report,
+)
+    monkeypatch.setattr(
+        main,
+        "generate_answer",
+        lambda query, chunks, conflict_chunks=None: conflict_report,
+    )
     monkeypatch.setattr(
         main,
         "build_authority_recommendation",
@@ -155,7 +167,11 @@ def test_ask_keeps_conflict_report_when_no_document_is_eligible(
         "candidates": [],
     }
 
-    monkeypatch.setattr(main, "generate_answer", lambda query, chunks: conflict_report)
+    monkeypatch.setattr(
+    main,
+    "generate_answer",
+    lambda query, chunks, conflict_chunks=None: conflict_report,
+)
     monkeypatch.setattr(
         main,
         "build_authority_recommendation",

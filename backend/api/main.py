@@ -12,7 +12,9 @@ from pydantic import BaseModel
 from sentence_transformers import SentenceTransformer
 from backend.retrieval.scope_filter import (
     extract_query_scope,
+    resolve_company_scope,
     filter_by_company,
+    filter_by_department_applicability,
 )
 from backend.ingestion.pdf_loader import extract_text_from_pdf
 from backend.ingestion.text_chunker import create_chunks
@@ -390,12 +392,20 @@ def ask_question(request: QuestionRequest):
 
         print("\nDetected query scope:", scope)
 
-        if len(scope["companies"]) > 1:
+        # Resolve against the entire indexed inventory before retrieval.
+        # Do not let retrieval scores or authority priorities choose a company.
+        scope = resolve_company_scope(scope, app.state.metadata)
+        if scope["scope_status"] in (
+            "multiple_requested", "clarification_required"
+        ):
+            available = ", ".join(scope["available_companies"]) or "none configured"
             return {
                 "question": query,
                 "answer": (
-                    "Multiple companies were detected. "
-                    "Please specify one company for this question."
+                    "Please specify one company for this question. "
+                    f"Recognized indexed companies: {available}. "
+                    "Example: What is the maximum number of work from home "
+                    "days per week for Northwind Engineering employees?"
                 ),
                 "sources": [],
                 "authority_recommendation": None,
@@ -422,6 +432,13 @@ def ask_question(request: QuestionRequest):
             scope,
         )
 
+        results = filter_by_department_applicability(
+            results,
+            scope,
+        )
+
+        print("Scope-filtered chunks:", len(results))
+
         print(
             "Company scope filtering:",
             original_count,
@@ -433,9 +450,10 @@ def ask_question(request: QuestionRequest):
         if not results:
             return {
                 "question": query,
-                "answer": "No relevant information found.",
+                "answer": "No relevant information found for the selected company.",
                 "sources": [],
                 "authority_recommendation": None,
+                "scope": scope,
             }
 
         print("Hybrid search retrieved", len(results), "chunks.")
@@ -484,6 +502,7 @@ def ask_question(request: QuestionRequest):
             "answer": answer,
             "sources": sources,
             "authority_recommendation": authority_recommendation,
+            "scope": scope,
         }
 
     except Exception as error:

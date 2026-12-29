@@ -1,7 +1,11 @@
 
 import re
 import ollama
-
+from backend.retrieval.policy_precedence import (
+    extract_remote_work_rules,
+    resolve_remote_work_precedence,
+    format_remote_work_precedence,
+)
 
 MODEL_NAME = "llama3.2:1b"
 
@@ -912,10 +916,45 @@ def detect_general_policy_conflicts(
             retrieved_chunks
         )
 
-    # Remote work
+        # Remote work
     if any(term in query_lower for term in [
         "remote", "work from home", "wfh"
     ]):
+
+        # Temporary runtime diagnostics: inspect the exact evidence passed here.
+        print("\\n========== REMOTE WORK INPUT ==========", flush=True)
+        print("Query:", query, flush=True)
+        print("Total chunks:", len(retrieved_chunks), flush=True)
+        for i, chunk in enumerate(retrieved_chunks, start=1):
+            content = chunk.get("text") or chunk.get("content") or ""
+            print(
+                f"Chunk {i} | Source: {chunk.get('source')} | "
+                f"Page: {chunk.get('page_number')} | Keys: {list(chunk.keys())}",
+                flush=True,
+            )
+            print("Text:", str(content)[:500], flush=True)
+        print("========================================", flush=True)
+
+        extracted_rules = extract_remote_work_rules(retrieved_chunks)
+        print("[DEBUG] extracted remote work rules:", repr(extracted_rules), flush=True)
+
+        # First check for an applicable department-specific rule.
+        precedence = resolve_remote_work_precedence(
+            query,
+            retrieved_chunks,
+        )
+        print(
+            "[DEBUG] remote work precedence:",
+            repr(precedence),
+            flush=True,
+        )
+
+        if precedence:
+            return format_remote_work_precedence(
+                precedence
+            )
+
+        # Preserve the existing conflict detector as fallback.
         claims = extract_remote_work_claims(
             query,
             retrieved_chunks
@@ -2132,8 +2171,18 @@ def generate_answer(
         query,
         conflict_evidence
     )
+    print(
+    "[TRACE 1] detect_conflicts:",
+    repr(conflict_report),
+    flush=True,
+)
 
     if conflict_report:
+        print(
+        "[DEBUG] detect_conflicts returned:",
+        conflict_report,
+        flush=True
+        )
         return conflict_report
 
     # 3. Check non-monetary annual leave conflicts.
@@ -2141,8 +2190,18 @@ def generate_answer(
         query,
         conflict_evidence
     )
+    print(
+    "[TRACE 2] annual_leave:",
+    repr(annual_leave_conflict),
+    flush=True,
+)
 
     if annual_leave_conflict:
+        print(
+        "[DEBUG] annual_leave detector returned:",
+        annual_leave_conflict,
+        flush=True
+        )
         return annual_leave_conflict
 
     # 4. Check all supported non-monetary policy conflicts.
@@ -2150,8 +2209,18 @@ def generate_answer(
         query,
         conflict_evidence
     )
+    print(
+    "[TRACE 3] general_policy:",
+    repr(policy_conflict),
+    flush=True,
+)
 
     if policy_conflict:
+        print(
+        "[DEBUG] general_policy detector returned:",
+        policy_conflict,
+        flush=True
+    )
         return policy_conflict
 
     # 3. Answer sick-leave questions deterministically when there is no conflict.
